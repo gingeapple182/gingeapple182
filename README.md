@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Oliver</h1>
-<h3 align="center">A Computer Science (Games Development) student passionate about gameplay, graphics, and interactive experiences.</h3>
+<h3 align="center">A Computer Science (Games Development) graduate passionate about gameplay, graphics, and interactive experiences.</h3>
 
 <p align="center">
   Final-year student building games and graphics projects with Godot, OpenGL, C++, and web technologies.
